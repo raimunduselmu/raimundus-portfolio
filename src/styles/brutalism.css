@@ -1,0 +1,55 @@
+:root {
+  --bg-cream: #fff8e7;
+  --ink-black: #111111;
+  --accent-orange: #ff5c35;
+  --accent-yellow: #ffd23f;
+  --accent-mint: #5ce1a6;
+  --accent-blue: #60a5fa;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--ink-black);
+  background-image: radial-gradient(rgba(17, 17, 17, 0.16) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.brutal-border {
+  border: 2.5px solid var(--ink-black);
+}
+
+.brutal-shadow {
+  box-shadow: 6px 6px 0px 0px var(--ink-black);
+}
+
+.brutal-shadow-sm {
+  box-shadow: 3px 3px 0px 0px var(--ink-black);
+}
+
+.brutal-press {
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.brutal-press:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0px 0px var(--ink-black);
+}
+
+.brutal-press:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0px 0px var(--ink-black);
+}
+
+.brutal-press-sm {
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.brutal-press-sm:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px 0px var(--ink-black);
+}
+
+.brutal-press-sm:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px 0px var(--ink-black);
+}
